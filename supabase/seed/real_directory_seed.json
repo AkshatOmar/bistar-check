@@ -1,0 +1,732 @@
+[
+  {
+    "name": "Brijwasi PG (Boy's PG)",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "C-412",
+    "display_address": "C-412, Alpha I, Greater Noida",
+    "latitude": 28.474203,
+    "longitude": 77.511017,
+    "source_url": null
+  },
+  {
+    "name": "Dev Girls and Boys PG",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "16, 9th St",
+    "display_address": "16, 9th St, Alpha I, Greater Noida",
+    "latitude": 28.473677,
+    "longitude": 77.514136,
+    "source_url": null
+  },
+  {
+    "name": "Dream House Boys Pg And Hostel in Greater Noida, Alpha 1",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "Dream house PG, Alpha 1 Block B Rd",
+    "display_address": "Dream house PG, Alpha 1 Block B Rd, Alpha I, Greater Noida",
+    "latitude": 28.475453,
+    "longitude": 77.508846,
+    "source_url": "https://dreamhomespgandhostel.online/"
+  },
+  {
+    "name": "Girls PG by Shubham",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "A-178",
+    "display_address": "A-178, Alpha I, Greater Noida",
+    "latitude": 28.471615,
+    "longitude": 77.509078,
+    "source_url": null
+  },
+  {
+    "name": "Jbb Boys Hostel And Pg",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "C-165, C Block Rd",
+    "display_address": "C-165, C Block Rd, Alpha I, Greater Noida",
+    "latitude": 28.472636,
+    "longitude": 77.508997,
+    "source_url": null
+  },
+  {
+    "name": "JBS boys pg",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "201, C Block Rd",
+    "display_address": "201, C Block Rd, Alpha I, Greater Noida",
+    "latitude": 28.472899,
+    "longitude": 77.510356,
+    "source_url": null
+  },
+  {
+    "name": "Pari pg and hostel",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "1, Alfa Marg",
+    "display_address": "1, Alfa Marg, Alpha I, Greater Noida",
+    "latitude": 28.472995,
+    "longitude": 77.509052,
+    "source_url": null
+  },
+  {
+    "name": "PG in Greater Noida Aranya Hostel",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "POCKET E, BLOCK GATE, E 33 alpha one, 3, Greater Noida",
+    "display_address": "POCKET E, BLOCK GATE, E 33 alpha one, 3, Greater Noida, Alpha I, Greater Noida",
+    "latitude": 28.472768,
+    "longitude": 77.512043,
+    "source_url": null
+  },
+  {
+    "name": "Prince Girl’s PG",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "C-472",
+    "display_address": "C-472, Alpha I, Greater Noida",
+    "latitude": 28.474547,
+    "longitude": 77.51068,
+    "source_url": null
+  },
+  {
+    "name": "Radhey PG",
+    "place_type": "pg",
+    "sector": "Alpha I",
+    "area": "D-61, 1st St, Irwo Palm Court Rail Vihar, Alpha I",
+    "display_address": "D-61, 1st St, Irwo Palm Court Rail Vihar, Alpha I, Alpha I, Greater Noida",
+    "latitude": 28.475593,
+    "longitude": 77.511533,
+    "source_url": null
+  },
+  {
+    "name": "Rk Boys Hostel",
+    "place_type": "hostel",
+    "sector": "Alpha I",
+    "area": "C-158, 2nd Cross St",
+    "display_address": "C-158, 2nd Cross St, Alpha I, Greater Noida",
+    "latitude": 28.472511,
+    "longitude": 77.508772,
+    "source_url": null
+  },
+  {
+    "name": "First Class Girls PG",
+    "place_type": "pg",
+    "sector": "Alpha II",
+    "area": "G-24, 1st Cross St, near Navin Hospital",
+    "display_address": "G-24, 1st Cross St, near Navin Hospital, Alpha II, Greater Noida",
+    "latitude": 28.478071,
+    "longitude": 77.516781,
+    "source_url": null
+  },
+  {
+    "name": "Krishna girls pg",
+    "place_type": "pg",
+    "sector": "Alpha II",
+    "area": "1st Cross St",
+    "display_address": "1st Cross St, Alpha II, Greater Noida",
+    "latitude": 28.476883,
+    "longitude": 77.520561,
+    "source_url": null
+  },
+  {
+    "name": "Maa Jagdamba Boys and Girls PG",
+    "place_type": "pg",
+    "sector": "Alpha II",
+    "area": "I 611, 2nd St",
+    "display_address": "I 611, 2nd St, Alpha II, Greater Noida",
+    "latitude": 28.477711,
+    "longitude": 77.519709,
+    "source_url": null
+  },
+  {
+    "name": "The Royal Boys PG",
+    "place_type": "pg",
+    "sector": "Alpha II",
+    "area": "H-15, 12th Cross St",
+    "display_address": "H-15, 12th Cross St, Alpha II, Greater Noida",
+    "latitude": 28.481164,
+    "longitude": 77.517786,
+    "source_url": null
+  },
+  {
+    "name": "Aahna Girl's Pg",
+    "place_type": "pg",
+    "sector": "Beta I",
+    "area": "Main street C-139",
+    "display_address": "Main street C-139, Beta I, Greater Noida",
+    "latitude": 28.479502,
+    "longitude": 77.505437,
+    "source_url": null
+  },
+  {
+    "name": "B.M.S PG boys hostel",
+    "place_type": "pg",
+    "sector": "Beta I",
+    "area": "C-192, 1st Cross Ave",
+    "display_address": "C-192, 1st Cross Ave, Beta I, Greater Noida",
+    "latitude": 28.479227,
+    "longitude": 77.505029,
+    "source_url": null
+  },
+  {
+    "name": "Balaji Residency Boys Pg & Hostel",
+    "place_type": "pg",
+    "sector": "Beta I",
+    "area": "A-142, Beta 1 Block A Rd",
+    "display_address": "A-142, Beta 1 Block A Rd, Beta I, Greater Noida",
+    "latitude": 28.477738,
+    "longitude": 77.504803,
+    "source_url": "http://www.harmonystay.in/"
+  },
+  {
+    "name": "JBB Hostel and PG",
+    "place_type": "pg",
+    "sector": "Beta I",
+    "area": "Beta Plaza, near by Knowedge Park",
+    "display_address": "Beta Plaza, near by Knowedge Park, Beta I, Greater Noida",
+    "latitude": 28.478618,
+    "longitude": 77.505021,
+    "source_url": null
+  },
+  {
+    "name": "Pooja Girls PG",
+    "place_type": "pg",
+    "sector": "Beta I",
+    "area": "Beta 1, C-261, Service Road",
+    "display_address": "Beta 1, C-261, Service Road, Beta I, Greater Noida",
+    "latitude": 28.481141,
+    "longitude": 77.503535,
+    "source_url": "https://poonam9412844820.wixsite.com/mysite"
+  },
+  {
+    "name": "Shivanya Niketan Girls PG",
+    "place_type": "pg",
+    "sector": "Beta I",
+    "area": "Girls PG, B -87, Main Rd, near Reliance Smart Mall",
+    "display_address": "Girls PG, B -87, Main Rd, near Reliance Smart Mall, Beta I, Greater Noida",
+    "latitude": 28.477809,
+    "longitude": 77.504476,
+    "source_url": null
+  },
+  {
+    "name": "Shubham Boys Hostel",
+    "place_type": "hostel",
+    "sector": "Beta I",
+    "area": "D147, beta 1st",
+    "display_address": "D147, beta 1st, Beta I, Greater Noida",
+    "latitude": 28.482966,
+    "longitude": 77.507235,
+    "source_url": "https://surveyheart.com/form/6251334f461abd4315901ae4"
+  },
+  {
+    "name": "Aunty PG for Girls",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "E-437",
+    "display_address": "E-437, Beta II, Greater Noida",
+    "latitude": 28.483036,
+    "longitude": 77.50843,
+    "source_url": null
+  },
+  {
+    "name": "Dev Girls PG Hostel",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "G-112, 3rd Cross St",
+    "display_address": "G-112, 3rd Cross St, Beta II, Greater Noida",
+    "latitude": 28.484322,
+    "longitude": 77.509779,
+    "source_url": null
+  },
+  {
+    "name": "Dream Homes PG for Girls",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "E280",
+    "display_address": "E280, Beta II, Greater Noida",
+    "latitude": 28.482357,
+    "longitude": 77.50917,
+    "source_url": null
+  },
+  {
+    "name": "Harshi Girls PG",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "G-314, Beta Sector 2 Rd",
+    "display_address": "G-314, Beta Sector 2 Rd, Beta II, Greater Noida",
+    "latitude": 28.488004,
+    "longitude": 77.509756,
+    "source_url": "http://www.chattybao.com/Harshi-Girls-Pg"
+  },
+  {
+    "name": "Indravata Pg And Boys Hostel",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "G-649",
+    "display_address": "G-649, Beta II, Greater Noida",
+    "latitude": 28.49026,
+    "longitude": 77.51172,
+    "source_url": null
+  },
+  {
+    "name": "Safe haven accommodation Hostel",
+    "place_type": "hostel",
+    "sector": "Beta II",
+    "area": "G, 194, Beta 2 Rd",
+    "display_address": "G, 194, Beta 2 Rd, Beta II, Greater Noida",
+    "latitude": 28.482913,
+    "longitude": 77.509598,
+    "source_url": null
+  },
+  {
+    "name": "Shail Sadan Boys PG and Shail Tiffin Service",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "Shail Sadan, F-116, Beta 2 Rd",
+    "display_address": "Shail Sadan, F-116, Beta 2 Rd, Beta II, Greater Noida",
+    "latitude": 28.481162,
+    "longitude": 77.51136,
+    "source_url": null
+  },
+  {
+    "name": "Shri Radha Girls PG",
+    "place_type": "pg",
+    "sector": "Beta II",
+    "area": "3rd St",
+    "display_address": "3rd St, Beta II, Greater Noida",
+    "latitude": 28.487412,
+    "longitude": 77.50792,
+    "source_url": "https://www.instagram.com/shriradhapgnhostels?igsh=Y3hueGt0ZHMyaHRt"
+  },
+  {
+    "name": "Greater Noida Boys PG",
+    "place_type": "pg",
+    "sector": "Delta I",
+    "area": "Delta1, E-287",
+    "display_address": "Delta1, E-287, Delta I, Greater Noida",
+    "latitude": 28.483668,
+    "longitude": 77.5235,
+    "source_url": null
+  },
+  {
+    "name": "Manvi Girls PG",
+    "place_type": "pg",
+    "sector": "Delta I",
+    "area": "I-660, near Metro Station-Delta 1",
+    "display_address": "I-660, near Metro Station-Delta 1, Delta I, Greater Noida",
+    "latitude": 28.479592,
+    "longitude": 77.521871,
+    "source_url": null
+  },
+  {
+    "name": "A-One Hostel & P.G.",
+    "place_type": "pg",
+    "sector": "Gamma I",
+    "area": "Gali 9, Guruteg Bahadur Market, Plot 10-13",
+    "display_address": "Gali 9, Guruteg Bahadur Market, Plot 10-13, Gamma I, Greater Noida",
+    "latitude": 28.481346,
+    "longitude": 77.499865,
+    "source_url": "https://maps.app.goo.gl/KBtgEhLGPN5PJXjj6"
+  },
+  {
+    "name": "Abhimanyu PG",
+    "place_type": "pg",
+    "sector": "Gamma I",
+    "area": "D 42/180, Gamma 1 Block D Rd",
+    "display_address": "D 42/180, Gamma 1 Block D Rd, Gamma I, Greater Noida",
+    "latitude": 28.487012,
+    "longitude": 77.499421,
+    "source_url": null
+  },
+  {
+    "name": "ClanBridge Living",
+    "place_type": "hostel",
+    "sector": "Gamma I",
+    "area": "1A/4, near Ishan Ayurvedic Medical College and Research Centre",
+    "display_address": "1A/4, near Ishan Ayurvedic Medical College and Research Centre, Gamma I, Greater Noida",
+    "latitude": 28.478368,
+    "longitude": 77.496952,
+    "source_url": "https://www.clanbridge.com/"
+  },
+  {
+    "name": "Manisai Residency Girls PG",
+    "place_type": "pg",
+    "sector": "Gamma I",
+    "area": "Gamma 1, Gate No -1, near Jagat Farm Market",
+    "display_address": "Gamma 1, Gate No -1, near Jagat Farm Market, Gamma I, Greater Noida",
+    "latitude": 28.484435,
+    "longitude": 77.499023,
+    "source_url": null
+  },
+  {
+    "name": "AB HOSTEL",
+    "place_type": "hostel",
+    "sector": "Knowledge Park I",
+    "area": "2c/1",
+    "display_address": "2c/1, Knowledge Park I, Greater Noida",
+    "latitude": 28.469122,
+    "longitude": 77.49575,
+    "source_url": "https://abhostel.in/"
+  },
+  {
+    "name": "G N Hostel Pvt Ltd.",
+    "place_type": "hostel",
+    "sector": "Knowledge Park I",
+    "area": "Plot No. 10",
+    "display_address": "Plot No. 10, Knowledge Park I, Greater Noida",
+    "latitude": 28.47015,
+    "longitude": 77.500125,
+    "source_url": "https://www.gnhostel.com/"
+  },
+  {
+    "name": "manya&kanak pg tugalpur",
+    "place_type": "pg",
+    "sector": "Knowledge Park I",
+    "area": "Barat Ghar Rd",
+    "display_address": "Barat Ghar Rd, Knowledge Park I, Greater Noida",
+    "latitude": 28.46558,
+    "longitude": 77.501044,
+    "source_url": null
+  },
+  {
+    "name": "RPH Residency",
+    "place_type": "hostel",
+    "sector": "Knowledge Park I",
+    "area": "Ishan Ayurvedic Knowledge Park 1, opposite Jagat Farm",
+    "display_address": "Ishan Ayurvedic Knowledge Park 1, opposite Jagat Farm, Knowledge Park I, Greater Noida",
+    "latitude": 28.478369,
+    "longitude": 77.498671,
+    "source_url": "http://rphresidency.com/"
+  },
+  {
+    "name": "A R Residency",
+    "place_type": "hostel",
+    "sector": "Knowledge Park II",
+    "area": "Plot No-BC-58, 69, Golf Link-1, near Metro Station-Knowledge Park 2",
+    "display_address": "Plot No-BC-58, 69, Golf Link-1, near Metro Station-Knowledge Park 2, Knowledge Park II, Greater Noida",
+    "latitude": 28.456047,
+    "longitude": 77.503866,
+    "source_url": "http://ar-residency.in/"
+  },
+  {
+    "name": "JIVA STAY",
+    "place_type": "hostel",
+    "sector": "Knowledge Park II",
+    "area": "CE-125, GOLF LINK-1, near KNOWLEDGE PARK 2",
+    "display_address": "CE-125, GOLF LINK-1, near KNOWLEDGE PARK 2, Knowledge Park II, Greater Noida",
+    "latitude": 28.458004,
+    "longitude": 77.50728,
+    "source_url": null
+  },
+  {
+    "name": "Palm hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park II",
+    "area": "hostel knowledge park2, 21/1, near INTERNATIONAL MARITIME INSTITUTE",
+    "display_address": "hostel knowledge park2, 21/1, near INTERNATIONAL MARITIME INSTITUTE, Knowledge Park II, Greater Noida",
+    "latitude": 28.467217,
+    "longitude": 77.495921,
+    "source_url": null
+  },
+  {
+    "name": "RPH Residency Girls Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park II",
+    "area": "2",
+    "display_address": "2, Knowledge Park II, Greater Noida",
+    "latitude": 28.460857,
+    "longitude": 77.495789,
+    "source_url": "http://www.rphresidency.com/"
+  },
+  {
+    "name": "Saraswati Niwas Group Of Hostels",
+    "place_type": "hostel",
+    "sector": "Knowledge Park II",
+    "area": "PLOT NO B17",
+    "display_address": "PLOT NO B17, Knowledge Park II, Greater Noida",
+    "latitude": 28.457326,
+    "longitude": 77.494214,
+    "source_url": null
+  },
+  {
+    "name": "Shakuntala PG",
+    "place_type": "pg",
+    "sector": "Knowledge Park II",
+    "area": "Knowledge Park II",
+    "display_address": "Knowledge Park II, Greater Noida",
+    "latitude": 28.459007,
+    "longitude": 77.488363,
+    "source_url": null
+  },
+  {
+    "name": "The Little Space Girls PG (Block 1)",
+    "place_type": "pg",
+    "sector": "Knowledge Park II",
+    "area": "C 42, near Knowledge Park 2 Metro Station Road",
+    "display_address": "C 42, near Knowledge Park 2 Metro Station Road, Knowledge Park II, Greater Noida",
+    "latitude": 28.457283,
+    "longitude": 77.505577,
+    "source_url": "https://littlespacegirlspg.blogspot.com/"
+  },
+  {
+    "name": "The paramount Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park II",
+    "area": "Knowledge Park II",
+    "display_address": "Knowledge Park II, Greater Noida",
+    "latitude": 28.459433,
+    "longitude": 77.487803,
+    "source_url": null
+  },
+  {
+    "name": "Aarambh Boys & Girls Hostel - Premium Hostel in Greater Noida",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "15/29A",
+    "display_address": "15/29A, Knowledge Park III, Greater Noida",
+    "latitude": 28.473089,
+    "longitude": 77.476571,
+    "source_url": null
+  },
+  {
+    "name": "Adsan girl’s hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "plot no - A4",
+    "display_address": "plot no - A4, Knowledge Park III, Greater Noida",
+    "latitude": 28.477521,
+    "longitude": 77.487898,
+    "source_url": null
+  },
+  {
+    "name": "Annapurna Girls Hostels and PG",
+    "place_type": "pg",
+    "sector": "Knowledge Park III",
+    "area": "C-26",
+    "display_address": "C-26, Knowledge Park III, Greater Noida",
+    "latitude": 28.478445,
+    "longitude": 77.489102,
+    "source_url": "https://annapurnahostels.com/"
+  },
+  {
+    "name": "INJ Boys Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Knowledge Park III",
+    "display_address": "Knowledge Park III, Greater Noida",
+    "latitude": 28.474758,
+    "longitude": 77.491508,
+    "source_url": null
+  },
+  {
+    "name": "Magadh Inn Girls Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "C6",
+    "display_address": "C6, Knowledge Park III, Greater Noida",
+    "latitude": 28.476571,
+    "longitude": 77.489389,
+    "source_url": "https://www.magadhinn.com/"
+  },
+  {
+    "name": "Magadh Inn girls Hostel campus -2",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Magadh Inn campus 2, C17, behind old campus",
+    "display_address": "Magadh Inn campus 2, C17, behind old campus, Knowledge Park III, Greater Noida",
+    "latitude": 28.478312,
+    "longitude": 77.490068,
+    "source_url": "https://www.magadhinn.com/"
+  },
+  {
+    "name": "Mannat Hostel - Best boy's Hostel in Greater Noida",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Plot No.75",
+    "display_address": "Plot No.75, Knowledge Park III, Greater Noida",
+    "latitude": 28.475663,
+    "longitude": 77.475442,
+    "source_url": "http://mannathostel.com/"
+  },
+  {
+    "name": "Myostel Girls Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "D-35",
+    "display_address": "D-35, Knowledge Park III, Greater Noida",
+    "latitude": 28.479179,
+    "longitude": 77.492123,
+    "source_url": "http://www.myostel.com/"
+  },
+  {
+    "name": "Nalanda Living Boys Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Plot No . 25/3A, besides of Inter Globe College",
+    "display_address": "Plot No . 25/3A, besides of Inter Globe College, Knowledge Park III, Greater Noida",
+    "latitude": 28.476551,
+    "longitude": 77.484185,
+    "source_url": "http://nalandaliving.com/"
+  },
+  {
+    "name": "Nalanda Living Queen Girls Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Plot No . 6B, behind Gurudwara, near G. L Bajaj College",
+    "display_address": "Plot No . 6B, behind Gurudwara, near G. L Bajaj College, Knowledge Park III, Greater Noida",
+    "latitude": 28.476315,
+    "longitude": 77.489496,
+    "source_url": "http://nalandaliving.com/"
+  },
+  {
+    "name": "Raksha Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "12A",
+    "display_address": "12A, Knowledge Park III, Greater Noida",
+    "latitude": 28.476193,
+    "longitude": 77.488682,
+    "source_url": "https://www.rakshahostel.com/"
+  },
+  {
+    "name": "Sanskar Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Sardar Fateh Singh Rd",
+    "display_address": "Sardar Fateh Singh Rd, Knowledge Park III, Greater Noida",
+    "latitude": 28.475155,
+    "longitude": 77.489279,
+    "source_url": null
+  },
+  {
+    "name": "Satvik Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Knowledge Park 3",
+    "display_address": "Knowledge Park 3, Knowledge Park III, Greater Noida",
+    "latitude": 28.475885,
+    "longitude": 77.489519,
+    "source_url": null
+  },
+  {
+    "name": "Shakuntlam Girls Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Plot no. B, 07",
+    "display_address": "Plot no. B, 07, Knowledge Park III, Greater Noida",
+    "latitude": 28.476009,
+    "longitude": 77.489626,
+    "source_url": null
+  },
+  {
+    "name": "The Castle Hostel",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "Orlean College of Pharmacy, Plot-42",
+    "display_address": "Orlean College of Pharmacy, Plot-42, Knowledge Park III, Greater Noida",
+    "latitude": 28.470148,
+    "longitude": 77.483183,
+    "source_url": "http://thecastlehostel.com/"
+  },
+  {
+    "name": "The Nest",
+    "place_type": "hostel",
+    "sector": "Knowledge Park III",
+    "area": "SHARDA UNIVERSITY, The Nest Knowledge Park 39C near Expo Mart &",
+    "display_address": "SHARDA UNIVERSITY, The Nest Knowledge Park 39C near Expo Mart &, Knowledge Park III, Greater Noida",
+    "latitude": 28.477734,
+    "longitude": 77.488164,
+    "source_url": "https://www.oyorooms.com/61843"
+  },
+  {
+    "name": "JR Residency Boys Hostel",
+    "place_type": "hostel",
+    "sector": "Omega I",
+    "area": "C 405",
+    "display_address": "C 405, Omega I, Greater Noida",
+    "latitude": 28.454981,
+    "longitude": 77.520128,
+    "source_url": null
+  },
+  {
+    "name": "Omega Hostel Pvt. Ltd.",
+    "place_type": "hostel",
+    "sector": "Omega I",
+    "area": "Sector Omega 1",
+    "display_address": "Sector Omega 1, Omega I, Greater Noida",
+    "latitude": 28.455443,
+    "longitude": 77.510011,
+    "source_url": null
+  },
+  {
+    "name": "Ezstays - Ansal CB-02 for Boys",
+    "place_type": "hostel",
+    "sector": "Pari Chowk",
+    "area": "Pari Chowk",
+    "display_address": "Pari Chowk, Greater Noida",
+    "latitude": 28.458115,
+    "longitude": 77.504259,
+    "source_url": "http://ezstays.in/"
+  },
+  {
+    "name": "Liv-Inn PG and Hostels",
+    "place_type": "pg",
+    "sector": "Pari Chowk",
+    "area": "B299, Pari Chowk",
+    "display_address": "B299, Pari Chowk, Pari Chowk, Greater Noida",
+    "latitude": 28.459835,
+    "longitude": 77.514171,
+    "source_url": null
+  },
+  {
+    "name": "Lotus Green boys PG & Hostels",
+    "place_type": "pg",
+    "sector": "Pari Chowk",
+    "area": "Pari Chowk",
+    "display_address": "Pari Chowk, Pari Chowk, Greater Noida",
+    "latitude": 28.467168,
+    "longitude": 77.503469,
+    "source_url": null
+  },
+  {
+    "name": "Manya PG and Hostels",
+    "place_type": "pg",
+    "sector": "Pari Chowk",
+    "area": "Pari Chowk",
+    "display_address": "Pari Chowk, Greater Noida",
+    "latitude": 28.46479,
+    "longitude": 77.502448,
+    "source_url": null
+  },
+  {
+    "name": "Tanwar Boys PG & Hostel",
+    "place_type": "pg",
+    "sector": "Pari Chowk",
+    "area": "metro station, near Pari Chowk",
+    "display_address": "metro station, near Pari Chowk, Pari Chowk, Greater Noida",
+    "latitude": 28.463095,
+    "longitude": 77.504628,
+    "source_url": "http://tanwarboyspghostel.xyz/"
+  },
+  {
+    "name": "Veerender PG and Boy Hostel",
+    "place_type": "pg",
+    "sector": "Pari Chowk",
+    "area": "8",
+    "display_address": "8, Pari Chowk, Greater Noida",
+    "latitude": 28.466341,
+    "longitude": 77.502482,
+    "source_url": null
+  },
+  {
+    "name": "Yashika Accommodation",
+    "place_type": "hostel",
+    "sector": "Pari Chowk",
+    "area": "CD-92, behind omax arcade, near Pari Chowk",
+    "display_address": "CD-92, behind omax arcade, near Pari Chowk, Pari Chowk, Greater Noida",
+    "latitude": 28.458758,
+    "longitude": 77.504486,
+    "source_url": null
+  }
+]
