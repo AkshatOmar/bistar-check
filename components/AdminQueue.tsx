@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { Check, Loader2, X } from "lucide-react";
+import { Check, ExternalLink, Loader2, X } from "lucide-react";
 import { moderateDispute, moderateReport } from "@/lib/actions";
 import { formatDate, SEVERITY_LABELS } from "@/lib/status";
 import type { Dispute, Report } from "@/lib/types";
@@ -89,6 +89,32 @@ export default function AdminQueue({ items: initial }: { items: Item[] }) {
               <p className="mt-2 font-mono text-xs text-slate-500">
                 {(d as Dispute).claimant_name} · {(d as Dispute).contact_email}
               </p>
+            )}
+            {item.kind === "report" && (d as Report).photo_urls?.length ? (
+              <div className="mt-3 flex flex-wrap gap-2">
+                {(d as Report).photo_urls!.map((url, i) => (
+                  <a key={url} href={url} target="_blank" rel="noreferrer" title="Open full size">
+                    {/* Signed URLs expire; next/image optimisation is not useful here. */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={url}
+                      alt={`Evidence photo ${i + 1} for ${d.place_name ?? "this report"}`}
+                      className="h-28 w-28 rounded-xl object-cover ring-1 ring-slate-200 transition hover:opacity-90"
+                    />
+                  </a>
+                ))}
+              </div>
+            ) : null}
+            {item.kind === "dispute" && (d as Dispute).proof_url && (
+              <a
+                href={(d as Dispute).proof_url!}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3.5 py-1.5 text-sm font-bold text-slate-700 transition hover:bg-slate-200"
+              >
+                <ExternalLink className="h-4 w-4" aria-hidden />
+                View treatment proof
+              </a>
             )}
             <div className="mt-4 flex gap-2.5">
               <button

@@ -63,6 +63,8 @@ export interface Dispute {
   place_slug?: string;
   place_sector?: string;
   has_proof?: boolean;
+  /** Signed URL for the treatment proof (admin queue only). */
+  proof_url?: string | null;
 }
 
 export interface PlaceFilters {

@@ -207,12 +207,35 @@ export async function getPendingReports(): Promise<Report[]> {
   type Row = Report & {
     places: { name: string; slug: string; sector: string; is_published: boolean } | null;
   };
-  return ((data ?? []) as unknown as Row[]).map((r) => ({
+  const reports = ((data ?? []) as unknown as Row[]).map((r) => ({
     ...r,
     place_name: r.places?.name,
     place_slug: r.places?.slug,
     place_sector: r.places?.sector,
   }));
+
+  // Evidence previews so the admin sees photos before approving them.
+  // Pending photos are not public-approved yet, hence no is_public_approved
+  // filter here; URLs are short-lived and this queue is admin-guarded.
+  if (reports.length > 0) {
+    const { data: photos } = await admin
+      .from("report_photos")
+      .select("report_id, storage_path")
+      .in(
+        "report_id",
+        reports.map((r) => r.id),
+      );
+    for (const photo of photos ?? []) {
+      const { data: signed } = await admin.storage
+        .from("report-evidence")
+        .createSignedUrl(photo.storage_path, 60 * 60);
+      if (signed?.signedUrl) {
+        const report = reports.find((r) => r.id === photo.report_id);
+        if (report) report.photo_urls = [...(report.photo_urls ?? []), signed.signedUrl];
+      }
+    }
+  }
+  return reports;
 }
 
 export async function getPendingDisputes(): Promise<Dispute[]> {
@@ -234,13 +257,30 @@ export async function getPendingDisputes(): Promise<Dispute[]> {
     proof_storage_path: string | null;
     places: { name: string; slug: string; sector: string } | null;
   };
-  return ((data ?? []) as unknown as Row[]).map((d) => ({
-    ...d,
-    has_proof: Boolean(d.proof_storage_path),
-    place_name: d.places?.name,
-    place_slug: d.places?.slug,
-    place_sector: d.places?.sector,
-  }));
+  const disputes = await Promise.all(
+    ((data ?? []) as unknown as Row[]).map(async (d) => {
+      // Signed URL so the admin can open the treatment proof (image or PDF)
+      // before approving; the raw storage path never reaches the client.
+      let proofUrl: string | null = null;
+      if (d.proof_storage_path) {
+        const { data: signed } = await admin.storage
+          .from("dispute-proofs")
+          .createSignedUrl(d.proof_storage_path, 60 * 60);
+        proofUrl = signed?.signedUrl ?? null;
+      }
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      const { proof_storage_path: _path, places: _places, ...rest } = d;
+      return {
+        ...rest,
+        has_proof: Boolean(d.proof_storage_path),
+        proof_url: proofUrl,
+        place_name: d.places?.name,
+        place_slug: d.places?.slug,
+        place_sector: d.places?.sector,
+      };
+    }),
+  );
+  return disputes;
 }
 
 export async function getAdminCounts() {
